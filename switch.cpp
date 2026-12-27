@@ -28,4 +28,5 @@ int main() {
             cout<<"Sunday";
             break;
     }
+    return 0;
 }
