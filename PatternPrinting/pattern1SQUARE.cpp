@@ -80,17 +80,40 @@
 //      NUMERIC TRIANGLE repeating row value
 //===================================================
 
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int n ;
+//     cin>>n;
+
+//     for (int i=1 ; i<=n ; i++){
+//         for(int j=1 ; j<=i ; j++){
+//             cout<<i<<"";
+//         }
+//         cout<<endl;
+//     }
+// }
+
+
+//=============================================
+//            REVERSE TRIANGLE
+//=============================================
+
 #include<iostream>
 using namespace std;
-
 int main(){
-    int n ;
+    int n;
     cin>>n;
 
-    for (int i=1 ; i<=n ; i++){
-        for(int j=1 ; j<=i ; j++){
-            cout<<i<<"";
+    for( int i=1 ; i<=n ; i++){
+        for( int j=1 ; j<=n-i+1 ; j++){
+            cout<<"*";
         }
         cout<<endl;
     }
 }
+
+
+
+
