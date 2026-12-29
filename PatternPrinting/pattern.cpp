@@ -211,6 +211,15 @@
 
 
 
+
+//=================================================
+//                  A
+//                  A B
+//                  A B C
+//                  A B C D
+//                  A B C D E
+//==================================================
+
 // #include<iostream>
 // using namespace std;
 // int main() {
@@ -229,22 +238,33 @@
 
 
 
+//===================================================
+//                     A B C D E
+//                     A B C D
+//                     A B C
+//                     A B
+//                     A
+//===================================================
+
+// #include<iostream>
+// using namespace std;
+// int main() {
+//     int n;
+//     cin>>n;
+
+//     //char start= 'A';
+//     for(int i=0; i<n ;i++){
+//         for(char ch='A' ; ch<='A'+(n-i-1) ; ch++){
+//             cout<<ch<<" ";
+//             //start +=1;
+//         }
+//         cout<<endl;
+//     }
+// }
 
 
 
 
-#include<iostream>
-using namespace std;
-int main() {
-    int n;
-    cin>>n;
+//========================================================
 
-    //char start= 'A';
-    for(int i=0; i<n ;i++){
-        for(char ch='A' ; ch<='A'+(n-i-1) ; ch++){
-            cout<<ch<<" ";
-            //start +=1;
-        }
-        cout<<endl;
-    }
-}
+
