@@ -211,15 +211,37 @@
 
 
 
+// #include<iostream>
+// using namespace std;
+// int main() {
+//     int n;
+//     cin>>n;
+
+//     char start= 'A';
+//     for(int i=0; i<n ;i++){
+//         for(char ch='A' ; ch<='A'+i ; ch++){
+//             cout<<ch<<" ";
+//             //start +=1;
+//         }
+//         cout<<endl;
+//     }
+// }
+
+
+
+
+
+
+
 #include<iostream>
 using namespace std;
 int main() {
     int n;
     cin>>n;
 
-    char start= 'A';
+    //char start= 'A';
     for(int i=0; i<n ;i++){
-        for(char ch='A' ; ch<='A'+i ; ch++){
+        for(char ch='A' ; ch<='A'+(n-i-1) ; ch++){
             cout<<ch<<" ";
             //start +=1;
         }
