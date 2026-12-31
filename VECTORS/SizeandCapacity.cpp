@@ -42,19 +42,36 @@
 
 
 
+// #include<iostream>
+// #include<vector>
+// using namespace std;
+// int main() {
+//     vector<int>v = {18,45,33,63,93};
+//     vector<int>v1(8,10);     //vector of size 8 having each element is 10
+//     vector<int>v2(v);       //vector 2 having elements of vector1 
+ 
+//     for( int val1 : v ){
+//         cout<<val1<<" ";
+//     }
+//     cout<<endl;
+//     for(int val2: v1){
+//         cout<<val2<<" ";
+//     }
+// }
+
+
+
+
 #include<iostream>
 #include<vector>
 using namespace std;
 int main() {
-    vector<int>v = {18,45,33,63,93};
-    vector<int>v1(8,10);     //vector of size 8 having each element is 10
-    vector<int>v2(v);       //vector 2 having elements of vector1 
- 
-    for( int val1 : v ){
-        cout<<val1<<" ";
+    vector<int>v = {7,18,33,45,63,93};
+    v.erase(v.begin());
+    v.erase(v.begin()+2);
+
+    for( int val: v){
+        cout<<val<<" ";
     }
-    cout<<endl;
-    for(int val2: v1){
-        cout<<val2<<" ";
-    }
+    
 }
