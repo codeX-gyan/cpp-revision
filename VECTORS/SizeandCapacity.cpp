@@ -67,11 +67,11 @@
 using namespace std;
 int main() {
     vector<int>v = {7,18,33,45,63,93};
-    v.erase(v.begin());
-    v.erase(v.begin()+2);
+    // v.erase(v.begin());                      //ERASE FUN CHANGE the SIZE of vector NOT THE CAPACITY of vector
+    // v.erase(v.begin()+2);
+    v.erase(v.begin(), v.begin()+3);
 
     for( int val: v){
         cout<<val<<" ";
-    }
-    
+    }  
 }
