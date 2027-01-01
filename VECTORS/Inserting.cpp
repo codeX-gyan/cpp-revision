@@ -12,6 +12,8 @@ using namespace std;
     }
     cout<<endl;
 
+    cout<<"is emoty : "<<v.empty()<<endl;
+
     cout<<v.size()<<endl;
     cout<<v.capacity();                //on clearing the vector only size reduces there is no impact on capacity
 }
